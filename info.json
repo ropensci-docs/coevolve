@@ -1,0 +1,13 @@
+{
+  "commit": {
+    "commit": "0bdc1ca4dbafdb70c4c88ec92e82d612fe36266f",
+    "author": "Scott Claessens <scott.claessens@gmail.com>",
+    "time": "2026-11-30T15:47:59Z",
+    "files": 4,
+    "merge": true,
+    "message": "Merge pull request #133 from ropensci/132-gamma-log-mean-scaling\n\nFix gamma_log mean scaling in coev_make_standata()"
+  },
+  "repo": "https://github.com/ropensci/coevolve",
+  "pkg": "coevolve",
+  "time": "2026-11-30T16:55:14Z"
+}
